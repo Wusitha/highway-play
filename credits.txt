@@ -1,0 +1,100 @@
+# Asset register
+
+Everything that ships with the game and where it came from.
+
+| Asset | Source | Licence | How checked | Changes |
+|---|---|---|---|---|
+| Roads, ramps, buildings, rivers, places (`world.json`, `world.bin`) | OpenStreetMap contributors | [ODbL 1.0](https://www.openstreetmap.org/copyright) | Known terms | Selected, smoothed, packed by `tools/map/build_map.py`. The derived data keeps the ODbL |
+| Terrain height (`dem.bin`) | Terrain Tiles on AWS Open Data (SRTM and others) | [Open, attribution](https://registry.opendata.aws/terrain-tiles/) | Known terms | Resampled to 75 m |
+| Drivers and taxi passengers (`data/people`) | [MakeHuman](http://www.makehumancommunity.org/) base body, targets, clothes, hair and skins, from the npm package [ara3d-data 1.4.0](https://www.npmjs.com/package/ara3d-data) | CC0 (MakeHuman team; clothes and hair packs by Margaret Toigo, Elvaerwyn, culturalibre, RehmanPolanski) | Licence file in the package read | Reshaped into invented faces, clothes recoloured, sarong, saree, shawl, glasses and mynah made in code (`tools/people`), simplified to 48 bones |
+| Surface textures (`public/tex`) | [Poly Haven](https://polyhaven.com/license) | CC0 | Known terms | Resized |
+| Detailed bodies, cabins and wheels of 14 vehicles (`data/cars/*.bin`): Executive Sedan, Sport Sedan, Luxury SUV, Hot Hatchback, Grand Tourer, Mid-Engine Supercar; wheels only from Boxy Off-Roader, Electric Fastback, Luxury Limousine, Rear-Engine Sports Coupe, Retro City Car | [Realistic Cars](https://vinish.dev/free-3d-models/realistic-cars) by vinish.dev, files from models.vinish.dev | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Licence and credit line read on the page and inside each file, 29 Dec 2026. Original designs without brand names | Fitted to the proportions of each game car, simplified to four levels of detail, cabin mirrored for driving on the left, soft shadows worked out, textures, number plates, roof rack and snorkel removed, recoloured, by `tools/cars/pack.mjs`. Thirteen cars also have new proportions, side lines, front and rear ends and lamps, designed for this game in `tools/cars/faces.mjs` and `shape.mjs` |
+| Spare supercar body and the sports rims (`car1.bin`) | [Car Concept, Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept), by Eric Chadwick, © 2024 Darmstadt Graphics Group GmbH | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/legalcode). Khronos logos are excluded from that licence and are not used | Licence file read | Logos, number plate and textures removed, simplified, narrowed and recoloured by `tools/cars/bake.mjs` |
+| Leaves, grass and fern (`leaves.webp`): island_tree_02, searsia_lucida, shrub_02, fern_02, grass_medium_02, pachira_aquatica_01, jacaranda_tree, tree_small_02 | [Poly Haven](https://polyhaven.com/license) | CC0 | Known terms | Rendered to flat pictures by `tools/plants/bake.mjs` |
+| Whole trees (`trees.bin`): jacaranda_tree, island_tree_01, tree_small_02 | [Poly Haven](https://polyhaven.com/license) | CC0 | Known terms | Wood simplified and leaves grouped into cards by `tools/plants/tree.mjs`. The coconut frond picture is modelled in code |
+| Recorded music: Upbeat Forever, Loopster, Highlight Reel, Blue Ska, Raving Energy (faster), Realizer, Laserpack, RetroFuture Nasty, Tyrant, Deep and Dirty, Beauty Flow, Lotus, Vadodora Chill Mix, Ethernight Club, Rising Tide, Rising Tide (faster), Aggressor, Hidden Wonders, Maccary Bay | Kevin MacLeod, [incompetech.com](https://incompetech.com/music/royalty-free/music.html) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Licence field of each track in the site's catalogue read on 29 Dec 2026 | Shortened, faded, loudness changed by `tools/audio/licensed.py`. Credited in the game |
+| Meme clips | Not in the repository. Private builds may carry a pack, see MEMES.md | Unknown, not cleared | Pages read, no terms found | - |
+| Sinhala male voice | [bedub-sinhala-roshan](https://huggingface.co/heyleydotdev/bedub-sinhala-roshan) | MPL 2.0 | Model page read | Speech output only. The model is not shipped |
+| Sinhala female voice | [bedub-sinhala-sanuki](https://huggingface.co/heyleydotdev/bedub-sinhala-sanuki) | MPL 2.0 | Model listing | Speech output only |
+| Sinhala female voice 2 | [dilu-tts](https://huggingface.co/chaturadilan/dilu-tts) | MIT | Model page tag | Speech output only |
+| Tamil voices | [rasa_male](https://huggingface.co/tinisoft/piper-ta_IN-rasa_male-medium), [rasa_female](https://huggingface.co/tinisoft/piper-ta_IN-rasa_female-medium), trained on [AI4Bharat Rasa](https://huggingface.co/datasets/ai4bharat/Rasa) | CC BY 4.0 | Model page read | Speech output only |
+| English voices | [Piper VCTK](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_GB/vctk/medium), trained on [VCTK](https://datashare.ed.ac.uk/handle/10283/3443) | CC BY 4.0 | Model card read | Speech output only |
+| Instrument sounds inside the music | FluidR3 GM by Frank Wen | MIT | Licence file read | Used to render original music |
+| Road, tyre, weather, crash, horn, siren, bird and crowd sounds | Freesound recordings by way of FSD50K, one by one in `docs/SOUND_CREDITS.md` | CC0 and CC BY | Licence of each clip read from the collection's own list | Cut, cleaned, layered and levelled by `tools/audio/field.py` |
+| Sinhala, Tamil and classic songs, bus horns, interface sounds, icon, vehicles, buildings, plants, people, signs | Made in code for this game | Project's own | - | - |
+| Stick No Bills by Mooniak (headings) | [Fontsource](https://fontsource.org/fonts/stick-no-bills) | SIL OFL 1.1 | Package licence | None |
+| Chapter pictures (`public/art`) | Rendered inside this game | Original | | None |
+| Inter, Saira, Noto Sans Sinhala, Noto Sans Tamil | [Fontsource](https://fontsource.org) | SIL OFL 1.1 | Package licence | None |
+| three.js | [threejs.org](https://threejs.org) | MIT | Package licence | None |
+| Electron and Chromium (desktop builds) | [electronjs.org](https://www.electronjs.org) | MIT and others, listed in `LICENSES.chromium.html` | Shipped with the build | None |
+
+No paid assets, uncleared recordings, real brand logos or voice copies of real people are used.
+
+The Welipenna building is modelled in code after drawings and a photograph published by its engineers ([CECB](https://www.cecb.lk)). Those pictures were looked at only, and none of them is in the game.
+
+## To do before a commercial release
+
+- Have someone qualified review the MPL 2.0 and CC BY 4.0 voice terms and the unclear base model behind the Dilu voice.
+- Keep the OpenStreetMap credit visible, and offer the derived map data under the ODbL. The build scripts here are enough to recreate it.
+
+# Recorded sounds and their authors
+
+Every recording comes from [Freesound](https://freesound.org) by way of FSD50K, a collection whose clips each carry their own licence. Only clips marked CC0 or CC BY were used; clips for non-commercial use were left out. `tools/audio/field.py` cuts, cleans, layers and levels them, so all are changed from the original.
+
+Collection: Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font, Xavier Serra. "FSD50K: an Open Dataset of Human-Labeled Sound Events", 2020. CC BY 4.0. [zenodo.org/record/4060432](https://zenodo.org/record/4060432)
+
+| Title | Author | Licence | Source |
+|---|---|---|---|
+| Metal Door Slam_SoundSmith.wav | Lunardrive | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/48980](https://freesound.org/s/48980/) |
+| Chrysler LHS tire squeal 04 (04-25-2009).wav | audible-edge | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/71739](https://freesound.org/s/71739/) |
+| Nissan Maxima burnout (04-25-2009).wav | audible-edge | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/71740](https://freesound.org/s/71740/) |
+| Dumpster_Diving.wav | 1sticky8 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/78484](https://freesound.org/s/78484/) |
+| Bus Step Lowering FS.wav | Sailor55 | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/87316](https://freesound.org/s/87316/) |
+| 20101205.07.morning.trucks.02.wav | dobroide | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/110692](https://freesound.org/s/110692/) |
+| wind_howling_01.wav | Fasolt | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/113173](https://freesound.org/s/113173/) |
+| red_vented_bulbul.wav | soundbytez | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/114435](https://freesound.org/s/114435/) |
+| Motorcycle Start Engine.wav | spenceomatic | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/119774](https://freesound.org/s/119774/) |
+| car-horn.wav | krissyeliot | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/125520](https://freesound.org/s/125520/) |
+| MISC_Police_Siren_Wailer_Static_001.wav | conleec | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/159753](https://freesound.org/s/159753/) |
+| Fast Traffic on the Highway | antique98 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/160684](https://freesound.org/s/160684/) |
+| Jet Plane Wind Noise Loop of a KC-135 Stratotanker 3.flac | qubodup | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/162415](https://freesound.org/s/162415/) |
+| Metal Tool Drag1.aif | timgormly | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/170962](https://freesound.org/s/170962/) |
+| restaurant.wav | cognito perceptu | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/174229](https://freesound.org/s/174229/) |
+| car door slam.wav | Corsica_S | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/184896](https://freesound.org/s/184896/) |
+| Wail and Yelp.mp3 | WBJB1 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/223824](https://freesound.org/s/223824/) |
+| Henkilöauto, suuntavilkku, suuntamerkki / A car, indicator, turn signal, interior, Ford Anglia, a 1967 model | YleArkisto | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/249647](https://freesound.org/s/249647/) |
+| Henkilöauto, tulo soralla, jarrutus / A car approaching, braking on gravel, shutting down, Ford Mustang | YleArkisto | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/253286](https://freesound.org/s/253286/) |
+| Henkilöauto, lähtö soralla / A car pulling away fast on gravel, MG-sports car, a 1967 model | YleArkisto | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/254894](https://freesound.org/s/254894/) |
+| Henkilöauto, äänimerkki, auton torvi / A car, horn honking, various, Saab 96, a 1966 model | YleArkisto | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/255699](https://freesound.org/s/255699/) |
+| 20150712_car.seat.belt.click.02.wav | dobroide | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/315735](https://freesound.org/s/315735/) |
+| Käsijarru, henkilöauto / Handbrake, car, clicks and creaks, interior, close sound, Volkswagen 1300, a 1971 model, VW | YleArkisto | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/316883](https://freesound.org/s/316883/) |
+| Ikkuna rikki, kivitys / Windows break, breaking glass, panes, throwing stones at windows, splinters tinkle | YleArkisto | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/320128](https://freesound.org/s/320128/) |
+| Concrete and Glass breaking in dumpster | rodincoil | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/321143](https://freesound.org/s/321143/) |
+| Thunder, Very Close, No Rain, C.wav | InspectorJ | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/321654](https://freesound.org/s/321654/) |
+| Deep thunder clap 04.wav | klankbeeld | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/323673](https://freesound.org/s/323673/) |
+| Huge Thunder clap | SoundLover16 | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/325156](https://freesound.org/s/325156/) |
+| Driver widow up - Suzuki.wav | LOVEBURD | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/329611](https://freesound.org/s/329611/) |
+| Crowd of Myna birds.mp3 | edranil | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/338173](https://freesound.org/s/338173/) |
+| Metallic_Barrel_Hits_Various.wav | mickyman5000 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/340496](https://freesound.org/s/340496/) |
+| Metallic_Ringing_Clicks_Hits.wav | mickyman5000 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/340523](https://freesound.org/s/340523/) |
+| Cicadas and Frogs Summer.wav | Bobbsy | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/344118](https://freesound.org/s/344118/) |
+| Car Crash_EXT.wav | PauliusI | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/346299](https://freesound.org/s/346299/) |
+| Car Crash_INT.wav | PauliusI | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/346300](https://freesound.org/s/346300/) |
+| Car Windshield Wipers | weaveofk | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/349188](https://freesound.org/s/349188/) |
+| T05 Motorcycle Crows.wav | cynthia7matty | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/353881](https://freesound.org/s/353881/) |
+| 2016-10-06 Thunder Crack.wav | kingsrow | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/361772](https://freesound.org/s/361772/) |
+| car_door_close.wav | AndrewAlexander | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/369051](https://freesound.org/s/369051/) |
+| Rain from Inside a Car | blewis20 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/369492](https://freesound.org/s/369492/) |
+| bus_engine_start_inside.wav | 13FPanska_Sychra_Petr | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/379386](https://freesound.org/s/379386/) |
+| Heavy rain.wav | BonnyOrbit | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/380153](https://freesound.org/s/380153/) |
+| bathroom vent in a Subway restaurant | ChrisReierson | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/384027](https://freesound.org/s/384027/) |
+| WaHi Airbrakes blast.mp3 | chripei | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/393663](https://freesound.org/s/393663/) |
+| Cars driving on a wet road (2).MP3 | macdaddyno1 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/396489](https://freesound.org/s/396489/) |
+| SFX_Car_Engine_Inside_Start.wav | GiocoSound | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/401554](https://freesound.org/s/401554/) |
+| SFX_Car_Engine_Outside_Start.wav | GiocoSound | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/401558](https://freesound.org/s/401558/) |
+| Voice of Jungle babbler bird.mp3 | arundasstp | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/404048](https://freesound.org/s/404048/) |
+| auto truck van ride int driving high speed highway engine purr.flac | kyles | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/404975](https://freesound.org/s/404975/) |
+| small town early morning city haze distant rooster nearby bird chirp nice echo short Saravena, Colombia 2016.flac | kyles | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/405054](https://freesound.org/s/405054/) |
+| metal bang.mp3 | Link-Boy | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/414848](https://freesound.org/s/414848/) |
+| Car Horn | Audy_Leonard | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/431841](https://freesound.org/s/431841/) |
+| 2 distant thunder claps.wav | mattoad | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/434352](https://freesound.org/s/434352/) |
