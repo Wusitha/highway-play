@@ -1,0 +1,45 @@
+{
+ "minor": [
+  "minor-1.mp3"
+ ],
+ "crash": [
+  "crash-1.mp3"
+ ],
+ "huge": [
+  "huge-1.mp3"
+ ],
+ "wreck": [
+  "wreck-1.mp3"
+ ],
+ "near": [
+  "near-1.mp3"
+ ],
+ "closing": [
+  "closing-1.mp3"
+ ],
+ "ragepass": [
+  "ragepass-1.mp3"
+ ],
+ "overrage": [
+  "overrage-1.mp3"
+ ],
+ "payback": [
+  "payback-1.mp3"
+ ],
+ "chill": [
+  "chill-1.mp3"
+ ],
+ "police": [
+  "police-1.mp3"
+ ],
+ "chase": [
+  "chase-1.mp3"
+ ],
+ "busted": [
+  "busted-1.mp3",
+  "busted-2.mp3"
+ ],
+ "thunder": [
+  "thunder-1.mp3"
+ ]
+}
