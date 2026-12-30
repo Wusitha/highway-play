@@ -14,7 +14,6 @@ Collection: Eduardo Fonseca, Xavier Favory, Jordi Pons, Frederic Font, Xavier Se
 | 20101205.07.morning.trucks.02.wav | dobroide | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/110692](https://freesound.org/s/110692/) |
 | wind_howling_01.wav | Fasolt | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/113173](https://freesound.org/s/113173/) |
 | red_vented_bulbul.wav | soundbytez | [CC BY 3.0](http://creativecommons.org/licenses/by/3.0/) | [freesound.org/s/114435](https://freesound.org/s/114435/) |
-| Motorcycle Start Engine.wav | spenceomatic | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/119774](https://freesound.org/s/119774/) |
 | car-horn.wav | krissyeliot | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/125520](https://freesound.org/s/125520/) |
 | MISC_Police_Siren_Wailer_Static_001.wav | conleec | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/159753](https://freesound.org/s/159753/) |
 | Fast Traffic on the Highway | antique98 | [CC0 1.0](http://creativecommons.org/publicdomain/zero/1.0/) | [freesound.org/s/160684](https://freesound.org/s/160684/) |
