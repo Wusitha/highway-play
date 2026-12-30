@@ -32,6 +32,7 @@ Everything that ships with the game and where it came from.
 | Chapter pictures (`public/art`) | Rendered inside this game | Original | | None |
 | Inter, Saira, Noto Sans Sinhala, Noto Sans Tamil | [Fontsource](https://fontsource.org) | SIL OFL 1.1 | Package licence | None |
 | three.js | [threejs.org](https://threejs.org) | MIT | Package licence | None |
+| meshoptimizer | [github.com/zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | MIT | Package licence, © Arseny Kapoulkine | None |
 | Electron and Chromium (desktop builds) | [electronjs.org](https://www.electronjs.org) | MIT and others, listed in `LICENSES.chromium.html` | Shipped with the build | None |
 
 No paid assets, real brand logos or voice copies of real people are used.
