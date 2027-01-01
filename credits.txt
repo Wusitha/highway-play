@@ -20,7 +20,7 @@ Everything that ships with the game and where it came from.
 | Leaves, grass and fern (`leaves.webp`): island_tree_02, searsia_lucida, shrub_02, fern_02, grass_medium_02, pachira_aquatica_01, jacaranda_tree, tree_small_02 | [Poly Haven](https://polyhaven.com/license) | CC0 | Known terms | Rendered to flat pictures by `tools/plants/bake.mjs` |
 | Whole trees (`trees.bin`): jacaranda_tree, island_tree_01, tree_small_02 | [Poly Haven](https://polyhaven.com/license) | CC0 | Known terms | Wood simplified and leaves grouped into cards by `tools/plants/tree.mjs`. The coconut frond picture is modelled in code |
 | Recorded music: Upbeat Forever, Loopster, Highlight Reel, Blue Ska, Raving Energy (faster), Realizer, Laserpack, RetroFuture Nasty, Tyrant, Deep and Dirty, Beauty Flow, Lotus, Vadodora Chill Mix, Ethernight Club, Rising Tide, Rising Tide (faster), Aggressor, Hidden Wonders, Maccary Bay | Kevin MacLeod, [incompetech.com](https://incompetech.com/music/royalty-free/music.html) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Licence field of each track in the site's catalogue read on 29 Dec 2026 | Shortened, faded, loudness changed by `tools/audio/licensed.py`. Credited in the game |
-| Fifteen short meme clips (`data/memes`) | Popular Sri Lankan clips chosen and supplied by the owner of the game | Free to use, as stated by the owner of the game | Not checked against a licence text | Silence cut, loudness evened out |
+| Meme clips | Not in the repository. Private builds may carry a pack, see MEMES.md | Unknown, not cleared | Pages read, no terms found | - |
 | Sinhala and English, men | [bedub-sinhala-roshan](https://huggingface.co/heyleydotdev/bedub-sinhala-roshan), by Dialog Axiata and the University of Moratuwa | MPL 2.0 | Model page read | Speech output only. The model is not shipped |
 | Sinhala, women | [bedub-sinhala-nipunika](https://huggingface.co/heyleydotdev/bedub-sinhala-nipunika), same makers | MPL 2.0 | Model listing | Speech output only |
 | English, women | [bedub-sinhala-sanuki](https://huggingface.co/heyleydotdev/bedub-sinhala-sanuki), same makers | MPL 2.0 | Model listing | Speech output only |
@@ -35,7 +35,7 @@ Everything that ships with the game and where it came from.
 | meshoptimizer | [github.com/zeux/meshoptimizer](https://github.com/zeux/meshoptimizer) | MIT | Package licence, © Arseny Kapoulkine | None |
 | Electron and Chromium (desktop builds) | [electronjs.org](https://www.electronjs.org) | MIT and others, listed in `LICENSES.chromium.html` | Shipped with the build | None |
 
-No paid assets, real brand logos or voice copies of real people are used.
+No paid assets, uncleared recordings, real brand logos or voice copies of real people are used.
 
 The Welipenna building is modelled in code after drawings and a photograph published by its engineers ([CECB](https://www.cecb.lk)). Those pictures were looked at only, and none of them is in the game.
 
